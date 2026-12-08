@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4eee5">
+  <meta name="description" content="The Days Between Bells — a story of first love, quiet memories, and the courage to keep going.">
+  <title>The Days Between Bells — A Novel</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="./" aria-label="The Days Between Bells home">TDBB<span> · </span>BOOK</a>
+    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle reading theme">☾</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <p class="eyebrow">A STORY IN FIFTEEN CHAPTERS</p>
+        <h1>THE DAYS<br><em>BETWEEN BELLS</em></h1>
+        <div class="ornament" aria-hidden="true">✳ ───────── ✳</div>
+        <p class="subtitle">Some stories stay with us long after the final bell.</p>
+        <p class="byline">A story of first love, quiet memories, and the courage to keep going.</p>
+        <button id="startReading" class="primary-btn" type="button">Begin reading <span>→</span></button>
+      </div>
+      <div class="hero-note" aria-hidden="true">15<br><small>CHAPTERS</small></div>
+    </section>
+
+    <section class="reader-layout" id="reader">
+      <aside class="chapter-panel">
+        <p class="eyebrow">THE BOOK</p>
+        <h2>Contents</h2>
+        <p class="chapter-count" id="chapterCount">15 chapters</p>
+        <nav id="chapterList" class="chapter-list" aria-label="Chapter navigation"></nav>
+      </aside>
+
+      <article class="reading-panel">
+        <div class="reading-topline">
+          <span id="chapterNumber">CHAPTER 01</span>
+          <span id="readingProgress">1 / 15</span>
+        </div>
+        <div class="progress-track"><div id="progressBar" class="progress-fill"></div></div>
+        <div class="chapter-heading">
+          <p class="eyebrow">THE DAYS BETWEEN BELLS</p>
+          <h2 id="chapterTitle">Loading your story…</h2>
+        </div>
+        <div id="chapterText" class="chapter-text" aria-live="polite"></div>
+        <div class="chapter-controls">
+          <button id="previousChapter" class="secondary-btn" type="button">← Previous</button>
+          <span id="chapterPosition">01 — 15</span>
+          <button id="nextChapter" class="primary-btn" type="button">Next chapter →</button>
+        </div>
+        <p class="closing-note">Some moments end. Some memories stay.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <span>THE DAYS BETWEEN BELLS</span>
+    <span>Made to be read slowly.</span>
+  </footer>
+</body>
+</html>
